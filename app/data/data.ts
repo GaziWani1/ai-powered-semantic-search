@@ -1,0 +1,123 @@
+export const Products = [
+    {
+        id: 1,
+        name: "Nike Air Force 1 '07",
+        category: "Shoes",
+        price: 120,
+        colors: ["White", "Black", "Red"],
+        size: ["7", "8", "9", "10", "11"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/air-force-1.jpg",
+        description: "The classic Nike Air Force 1 ‘07 combines timeless design with modern comfort, featuring durable leather and responsive cushioning.",
+        features: ["Durable leather upper", "Air cushioning", "Iconic street style"]
+    },
+    {
+        id: 2,
+        name: "Nike Air Max 90",
+        category: "Shoes",
+        price: 140,
+        colors: ["Black/White", "Grey/Blue", "Red"],
+        size: ["7", "8", "9", "10", "12"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/air-max-90.jpg",
+        description: "A retro classic, the Nike Air Max 90 delivers iconic style and all-day comfort with visible Max Air cushioning.",
+        features: ["Retro design", "Max Air cushioning", "Premium comfort"]
+    },
+    {
+        id: 3,
+        name: "Nike Dunk Low Retro",
+        category: "Shoes",
+        price: 110,
+        colors: ["White/Blue", "Black/White", "Green/Yellow"],
+        size: ["6", "7", "8", "9", "10"],
+        inStock: false,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/dunk-low.jpg",
+        description: "The Nike Dunk Low Retro brings back ‘80s basketball style with premium materials and a bold color-block design.",
+        features: ["‘80s inspired design", "Padded collar", "Classic color blocking"]
+    },
+    {
+        id: 4,
+        name: "Nike Blazer Mid '77",
+        category: "Shoes",
+        price: 105,
+        colors: ["White/Black", "Green", "Navy Blue"],
+        size: ["7", "8", "9", "10", "11"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/blazer-mid-77.jpg",
+        description: "Vintage style meets modern performance in the Nike Blazer Mid ‘77, built with smooth leather and classic details.",
+        features: ["Vintage hoops look", "Durable leather", "Rubber sole for traction"]
+    },
+    {
+        id: 5,
+        name: "Nike Pegasus 40",
+        category: "Running Shoes",
+        price: 130,
+        colors: ["Grey/Red", "Black/White", "Blue"],
+        size: ["7", "8", "9", "10", "12"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/pegasus-40.jpg",
+        description: "Designed for everyday runs, the Nike Pegasus 40 offers lightweight support, responsive cushioning, and breathable mesh.",
+        features: ["Responsive cushioning", "Lightweight support", "Breathable mesh"]
+    },
+    {
+        id: 6,
+        name: "Nike ZoomX Vaporfly Next% 2",
+        category: "Running Shoes",
+        price: 250,
+        colors: ["Pink", "White/Green", "Black"],
+        size: ["7", "8", "9", "10"],
+        inStock: false,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/vaporfly-next-2.jpg",
+        description: "Engineered for speed, the ZoomX Vaporfly Next% 2 helps you chase personal bests with lightweight materials and carbon-fiber propulsion.",
+        features: ["Carbon-fiber plate", "Lightweight build", "Elite marathon shoe"]
+    },
+    {
+        id: 7,
+        name: "Nike Metcon 9",
+        category: "Training Shoes",
+        price: 150,
+        colors: ["Black/Red", "Grey/Orange", "White"],
+        size: ["7", "8", "9", "10", "11"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/metcon-9.jpg",
+        description: "The Nike Metcon 9 is built for high-intensity training, offering superior stability, grip, and durability for every workout.",
+        features: ["Stable base", "Enhanced grip", "Durable design"]
+    },
+    {
+        id: 8,
+        name: "Nike LeBron Witness 8",
+        category: "Basketball Shoes",
+        price: 135,
+        colors: ["Black/Gold", "White/Red", "Blue"],
+        size: ["8", "9", "10", "11", "12"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/lebron-witness-8.jpg",
+        description: "Dominate the court with the LeBron Witness 8, featuring lightweight support and responsive cushioning for explosive moves.",
+        features: ["LeBron signature style", "Lightweight feel", "Responsive cushioning"]
+    },
+    {
+        id: 9,
+        name: "Nike Giannis Immortality 3",
+        category: "Basketball Shoes",
+        price: 95,
+        colors: ["White/Red", "Black/Green", "Blue/Yellow"],
+        size: ["7", "8", "9", "10", "11"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/giannis-immortality-3.jpg",
+        description: "Inspired by Giannis’s unique game, the Immortality 3 provides lightweight cushioning and multidirectional traction.",
+        features: ["Giannis-inspired design", "Cushioned midsole", "Traction outsole"]
+    },
+    {
+        id: 10,
+        name: "Nike Tiempo Legend 10 Academy",
+        category: "Football Boots",
+        price: 85,
+        colors: ["Black/White", "Blue/Orange", "Red"],
+        size: ["7", "8", "9", "10", "11"],
+        inStock: true,
+        image: "https://static.nike.com/a/images/t_PDP_1280_v1/f_auto,q_auto:eco/tiempo-legend-10.jpg",
+        description: "The Tiempo Legend 10 Academy combines soft synthetic leather with enhanced touch, perfect for controlling the pitch.",
+        features: ["Soft synthetic leather", "Enhanced ball touch", "Firm ground studs"]
+    },
+    // ... Continue same structure up to id: 20
+];
